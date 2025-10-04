@@ -474,3 +474,4 @@
 ::1 - - [14/Sep/2025:09:42:24 +0000] "GET /api/wishlist/AT9Z7Hmu4dQYGzV_ITgiA HTTP/1.1" 200 2 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" reqId=LRTxU1Eb userId=anonymous
 ::1 - - [14/Sep/2025:09:42:24 +0000] "GET /api/wishlist/AT9Z7Hmu4dQYGzV_ITgiA HTTP/1.1" 200 2 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" reqId=XogmRrJP userId=anonymous
 ::1 - - [14/Sep/2025:09:42:26 +0000] "GET /api/products HTTP/1.1" 200 3367 "-" "node" reqId=_tDSCmLv userId=anonymous
+::ffff:127.0.0.1 - - [04/Oct/2025:05:48:21 +0000] "GET /api/products HTTP/1.1" 200 3367 "-" "node" reqId=CNLGiiUk userId=anonymous

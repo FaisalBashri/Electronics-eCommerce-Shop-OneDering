@@ -1,3 +1,4 @@
+const { nanoid } = require('nanoid');
 const morgan = require('morgan');
 const fs = require('fs');
 const path = require('path');
