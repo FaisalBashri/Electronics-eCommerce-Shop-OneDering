@@ -1,3 +1,5 @@
+import { title } from "process";
+
 export const categoryMenuList = [
   {
     id: 1,
@@ -59,6 +61,12 @@ export const categoryMenuList = [
     src: "/headphone icon.png",
     href: "/shop/headphones"
   },
+  {
+    id: 11,
+    title: "Others",
+    src: "/shipping icon.png",
+    href: "/shop/others"
+  }
 ];
 
 export const incentives = [
